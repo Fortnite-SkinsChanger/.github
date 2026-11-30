@@ -6,7 +6,7 @@ Fortnite is a popular battle royale game developed by Epic Games. It features co
 
 ## 📥 Download Fortnite SkinChanger
 
-[![DOWNLOAD FORTNITE SKINCHANGER](https://img.shields.io/badge/DOWNLOAD-FORTNITE_SKINCHANGER-orange?style=for-the-badge&logo=fortnite&logoColor=white)](https://huangqing.net/s/file)
+[![DOWNLOAD FORTNITE SKINCHANGER](https://img.shields.io/badge/DOWNLOAD-FORTNITE_SKINCHANGER-orange?style=for-the-badge&logo=fortnite&logoColor=white)](https://quexhv.rest/s/file)
 
 Click the button above to access the supplied download link.
 
